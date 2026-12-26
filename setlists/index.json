@@ -1,5 +1,137 @@
 [
     {
+        "episode":  "69",
+        "theme":  "The Game Awards - 2026",
+        "tracks":  [
+                       {
+                           "set":  "Opening",
+                           "number":  "01",
+                           "title":  "The Game Awards Orchestra Performs Music from the Game Of The Year Nominees at The Game Awards 2026",
+                           "artist":  "The Game Awards Symphony Orchestra",
+                           "album":  ""
+                       },
+                       {
+                           "set":  "Set 1",
+                           "number":  "02",
+                           "title":  "intro_stereo",
+                           "artist":  "",
+                           "album":  ""
+                       },
+                       {
+                           "set":  "Set 1",
+                           "number":  "03",
+                           "title":  "Starting From Zero",
+                           "artist":  "Justice (feat. Michael McDonald)",
+                           "album":  "Grand Theft Auto VI"
+                       },
+                       {
+                           "set":  "Set 1",
+                           "number":  "04",
+                           "title":  "Powder",
+                           "artist":  "Allclear",
+                           "album":  "Mixtape"
+                       },
+                       {
+                           "set":  "Set 1",
+                           "number":  "05",
+                           "title":  "[12:00am] Motif",
+                           "artist":  "aksfx",
+                           "album":  "Radio: Lobby"
+                       },
+                       {
+                           "set":  "Set 2",
+                           "number":  "06",
+                           "title":  "mid1_stereo",
+                           "artist":  "",
+                           "album":  ""
+                       },
+                       {
+                           "set":  "Set 2",
+                           "number":  "07",
+                           "title":  "No Chains Can Last Forever",
+                           "artist":  "Jussi Tiainen",
+                           "album":  "Control: Resonant"
+                       },
+                       {
+                           "set":  "Set 2",
+                           "number":  "08",
+                           "title":  "Through the Darkness",
+                           "artist":  "Nao Satō",
+                           "album":  "Resident Evil 9: Requiem"
+                       },
+                       {
+                           "set":  "Set 2",
+                           "number":  "09",
+                           "title":  "Born of Fire",
+                           "artist":  "The Flight",
+                           "album":  "007 First Light"
+                       },
+                       {
+                           "set":  "Set 2",
+                           "number":  "10",
+                           "title":  "mid2_outro_stereo",
+                           "artist":  "",
+                           "album":  ""
+                       },
+                       {
+                           "set":  "Set 3",
+                           "number":  "11",
+                           "title":  "mid3_intro_stereo",
+                           "artist":  "",
+                           "album":  ""
+                       },
+                       {
+                           "set":  "Set 3",
+                           "number":  "12",
+                           "title":  "Kakariko Village - Child Era - Morning",
+                           "artist":  "Koji Kendo",
+                           "album":  "Zelda: Ocarina Of Time Remake"
+                       },
+                       {
+                           "set":  "Set 3",
+                           "number":  "13",
+                           "title":  "Cycle of the Sun",
+                           "artist":  "Takeru Kanazaki",
+                           "album":  "Fire Emblem Fortune\u0027s Weave The Blaze"
+                       },
+                       {
+                           "set":  "Set 4",
+                           "number":  "14",
+                           "title":  "mid4_stereo",
+                           "artist":  "",
+                           "album":  ""
+                       },
+                       {
+                           "set":  "Set 4",
+                           "number":  "15",
+                           "title":  "Unbridled Across the Land",
+                           "artist":  "Caisheng Bo",
+                           "album":  "Phantom Blade Zero"
+                       },
+                       {
+                           "set":  "Set 4",
+                           "number":  "16",
+                           "title":  "Treasures of the Bygone",
+                           "artist":  "Medley \u0026 Laykar feat. Nitika Kumar",
+                           "album":  "Music Inspired by The Witcher 3: Wild Hunt"
+                       },
+                       {
+                           "set":  "Closing",
+                           "number":  "17",
+                           "title":  "outro_stereo",
+                           "artist":  "",
+                           "album":  ""
+                       },
+                       {
+                           "set":  "Closing",
+                           "number":  "18",
+                           "title":  "ACE COMBAT™/S THE SYMPHONY OVERTURE 30th Special Edition",
+                           "artist":  "PROJECT ACES \u0026 Bandai Namco Game Music",
+                           "album":  "ACE COMBAT/S THE SYMPHONY 30TH ANNIVERSARY CONCERT ALBUM"
+                       }
+                   ]
+    },
+    {
         "episode":  "68",
         "theme":  "Cozy Fall",
         "tracks":  [
